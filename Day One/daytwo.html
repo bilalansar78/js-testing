@@ -1,0 +1,234 @@
+/<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test</title>
+</head>
+<body>
+    <!-- <h1 id="helllo">hello</h1>
+    <p id="looping"></p>
+    <p id="doublecateremoving"></p>
+    <p id="smallernumfind">aaaaaaa</p>
+    <p id="largetsnumfind"></p> -->
+
+
+<!-- script tag second part -->
+
+<!-- 
+    <h1>Lets Make Some Logic</h1>
+
+    <p id="uniqiee">unique array</p>
+    <p id="uniquetwo">unbique two</p>
+    <div id="uniwuethree">unique three</div> -->
+
+    <!-- script tag 3  -->
+<!-- <h1>find smaller and larger</h1>
+<p id="ursmaller">smaller number </p>
+<p id="smallerone"></p>
+<p id="largerfinder"></p> -->
+    <script>
+     
+ const looop = [4, 5, 10, 2, 17, 28];
+        let number = 17;
+        for (i = 0; i<=looop.length; i++) {
+            if (looop[i] == number) {
+               document.getElementById('looping').innerHTML = `the index number of ${number} is ${i}`
+            }
+        }
+
+        // find duplicate number in array 
+
+        // let doubleelements=[5,4,3,2,10,4,5,15,18]
+
+        // let removedouble=new Set(...doubleelements)
+
+        // document.getElementById('doublecateremoving').innerHTML=removedouble;
+
+
+        // find smallest number  in an array 
+
+        let smallernum=[2,5,13,17,19,78,2,3,1]
+        let smelerr=smallernum[0]
+        for (i=0;i<=smallernum.length;i++){
+            if (smallernum[i]<smelerr){
+              smelerr=smallernum[i]
+            }
+        }
+        document.getElementById("smallernumfind").innerHTML=smelerr;
+        // find largest number 
+
+             let largetsnum=[1,5,13,17,19,78,2,3]
+        let largest=largetsnum[0]
+        for (i=0;i<=largetsnum.length;i++){
+            if (largetsnum[i]>largest){
+              largest=largetsnum[i]
+            }
+        }
+        document.getElementById("largetsnumfind").innerHTML=largest;
+
+    </script>
+
+    <script>
+// remove duplicates from Array
+const duplicatarry=[3,5,3,3,4,5,67,785,5,92]
+let text=[];
+
+for(i=0;i<=duplicatarry.length;i++){
+if (!text.includes(duplicatarry[i])){
+text.push(duplicatarry[i]);
+
+}
+}
+document.getElementById('uniqiee').innerHTML=text;
+
+let doubletwo=[76,5,6,7,4,4,5,6,8,6,4,4,,6,7,8,7,6,5,4,6,7];
+
+let uniquetwo=[]
+
+for (i=0;i<=doubletwo.length;i++){
+if(!uniquetwo.includes(doubletwo[i])){
+uniquetwo.push(doubletwo[i])
+}
+}
+document.getElementById("uniquetwo").innerHTML=uniquetwo;
+
+let uniquef=[5,6,7,4,4,5,6,8,6,4,4,,6,7,785,4,5,65,7,8,9]
+let uniee=[]
+for (i=0;i<=uniquef.length;i++){
+    if(!uniee.includes(uniquef[i])){
+        uniee.push(uniquef[i])
+    }
+}
+document.getElementById("uniwuethree").innerHTML=uniee;
+
+    </script>
+
+    <script>
+const  smaller=[10, 5, 8, 20, 3, 15];
+
+const ursmaller=Math.min(...smaller)
+
+document.getElementById('ursmaller').innerHTML=ursmaller;
+
+// let larget find 
+ const largerr=[10, 5, 8,600, 20, 3, 15, 67,500]
+
+ const urlarger=Math.max(...largerr);
+
+ document.getElementById("largerfinder").innerHTML=urlarger;
+
+// add new properties in object using prototype
+
+function AddObject(first,last,age,number,language){
+this.firstName=first;
+this.lastName=last;
+this.age=age;
+this.number;
+}
+
+AddObject.prototype.language="english";
+let editedObject=new AddObject("ali","ahmad",50,345676)
+document.write(editedObject.language)
+
+//   explain callback function in js 
+
+function helloCode(){
+    document.write("hello I am Callback Function")
+}
+
+function mainFnction(){
+helloCode()
+}
+document.write(mainFnction())
+
+// or we can 
+function displayer(some){
+    document.getElementById("callbackfn").innerHTML=some;
+}
+
+function secondCall(x,y,myCallback){
+let z=x+y;
+myCallback(z)
+}
+secondCall(2,5,displayer);
+
+
+
+
+    </script>
+
+    <h1>Home Practice</h1>
+<script>
+    // array joiin 
+    let aryjoin=[3,4,5,6,6,4,34,3]
+   document.write(aryjoin.join('*'))
+//    array push 
+   let arypush=[5,4,6,7,97,4,5,7,4]
+   let pushthis=arypush.push(4444,6788,544)
+   document.write("<hr>"+arypush+"<hr>")
+//    array splice 
+let arraysplice=[3,4,5,6,,3,34,45,5,6,3]
+
+
+
+// javascript function that reverse strting 
+
+// let stringreverse="car,book,ajmal,akmal"  //convert to array first
+// let cnvrtedstring=stringreverse.split("|")
+// // document.write(typeof(cnvrtedstring)) //converted to array
+// let reversestring=cnvrtedstring.reverse();  // now it is reversed 
+// let cnvertstring=reversestring.toString();
+// document.write(reversestring)
+
+// differenece between == and === operator 
+// == comapre values and === comapare value and also type of data 
+
+// print array colors using for loop 
+// let favColor=["red","black","blue","pink","white"]
+// for(let i=0;i<favColor.length;i++){
+// document.write(favColor[i])
+// }
+
+// callback function with example 
+
+function displayer(some){
+document.write(some)
+}
+
+function comingdata(x,y,myCallback){
+let result=x+y;
+myCallback(result)
+}
+
+comingdata(5,4,displayer)
+
+// add property in object using prototype 
+
+// let constructorObject=Constructor(){
+// firstName=fname,
+// lastName=lname,
+// age=age
+
+// }
+
+// document.write
+
+
+// 16)   Print i love Pakistan 40 times?using for loop?
+
+for (let i=0;i<=40;i++){
+document.write(i+" i love pakistan"+"<br>")
+}
+
+
+
+
+
+
+
+
+</script>
+
+</body>
+</html>
